@@ -15,9 +15,15 @@
 <div align="center"><img height="180" src="https://github-readme-stats.vercel.app/api?username=linuxdosub&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" alt="GitHub 统计" /> <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=linuxdosub&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="常用语言" />
 <img src="https://streak-stats.demolab.com?user=linuxdosub&theme=tokyonight&hide_border=true" alt="GitHub 连续贡献" /></div>
 
-
+<div align="center"><img src="https://github-profile-trophy.vercel.app/?username=linuxdosub&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub 资料奖杯" /></div>
 </div>
+<div align="center">
+https://img.shields.io/badge/%E7%BB%99%20HCR2%20Research%20%E7%82%B9%E4%B8%AA%20Star-24C6DC?style=for-the-badge&logo=github&logoColor=white
 
+
+https://komarev.com/ghpvc/?username=linuxdosub&label=PROFILE+VIEWS&color=24c6dc&style=for-the-badge
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24c6dc,50:302b63,100:0f0c29&height=120&section=footer" alt="footer" width="100%"/></div>
 ---
 
 ## 👾 关于我
