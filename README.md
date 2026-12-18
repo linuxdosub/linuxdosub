@@ -18,10 +18,7 @@
 <div align="center"><img src="https://github-profile-trophy.vercel.app/?username=linuxdosub&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub 资料奖杯" /></div>
 </div>
 <div align="center">
-https://img.shields.io/badge/%E7%BB%99%20HCR2%20Research%20%E7%82%B9%E4%B8%AA%20Star-24C6DC?style=for-the-badge&logo=github&logoColor=white
 
-
-https://komarev.com/ghpvc/?username=linuxdosub&label=PROFILE+VIEWS&color=24c6dc&style=for-the-badge
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24c6dc,50:302b63,100:0f0c29&height=120&section=footer" alt="footer" width="100%"/></div>
 ---
