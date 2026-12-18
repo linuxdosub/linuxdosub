@@ -12,6 +12,10 @@
 [![GitHub](https://img.shields.io/badge/GitHub-linuxdosub-121011?style=for-the-badge&logo=github&logoColor=white)](https://github.com/linuxdosub)
 [![HCR2 Research](https://img.shields.io/badge/HCR2%20Research-6Mouse%2Fhcr2--research-24C6DC?style=for-the-badge&logo=github&logoColor=white)](https://github.com/6Mouse/hcr2-research)
 
+<div align="center"><img height="180" src="https://github-readme-stats.vercel.app/api?username=linuxdosub&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" alt="GitHub 统计" /> <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=linuxdosub&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="常用语言" />
+<img src="https://streak-stats.demolab.com?user=linuxdosub&theme=tokyonight&hide_border=true" alt="GitHub 连续贡献" /></div>
+
+
 </div>
 
 ---
@@ -29,5 +33,3 @@ class luozuo:
 
     def currently(self):
         return "让 HCR2 1.76.1 的核心函数一个个被精确匹配 ⚡"
-<div align="center"><img height="180" src="https://github-readme-stats.vercel.app/api?username=linuxdosub&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" alt="GitHub 统计" /> <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=linuxdosub&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="常用语言" />
-<img src="https://streak-stats.demolab.com?user=linuxdosub&theme=tokyonight&hide_border=true" alt="GitHub 连续贡献" /></div>
