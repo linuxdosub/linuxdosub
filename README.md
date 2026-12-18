@@ -29,3 +29,5 @@ class luozuo:
 
     def currently(self):
         return "让 HCR2 1.76.1 的核心函数一个个被精确匹配 ⚡"
+<div align="center"><img height="180" src="https://github-readme-stats.vercel.app/api?username=linuxdosub&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" alt="GitHub 统计" /> <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=linuxdosub&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="常用语言" />
+<img src="https://streak-stats.demolab.com?user=linuxdosub&theme=tokyonight&hide_border=true" alt="GitHub 连续贡献" /></div>
